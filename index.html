@@ -1,0 +1,45 @@
+< DOCTYPE html=
+<html lang="ru">
+<head>
+<meta charset= UTF-8">
+‹meta name= viewport content="width=device-width, initial-scale=1.0'>
+<title>Генератор QR-кода</title>
+clink rel= stylesheet href= style.css >
+</ head>
+<body>
+‹div class= "generator'>
+<div class="generator_left">
+<h1 class= generator_title">Генератор QR-кода</h1 >
+<div class= generator_item'>
+‹label for= text-url" class= generator_label'> URL или текст≤/label>
+‹input type="text" id="text-url" placeholder="ведите текст"
+class="generator_input"›
+</dive
+<div class= generator_item">
+‹label class- generator_Jabel'>Размер (px)</label>
+<div class= generator_radio-group">
+<input type= radio id= size150 name= qr-size value= 150"
+class="generator_radio">
+‹label for= size1 50" class= generator_radio-label >150px/label>
+‹input type='radio" id="size200' name=or-size' value='200"
+class="generator_radio>
+‹label for="size200" class="generator_radio-label'>200pxs/label>
+‹input type=radio" id="size300' name= qr-size" value="300"
+class="generator_radio" checked>
+< label for= "size300" class="generator_radio-label"=300px=/label>
+</div>
+</div»
+«button type= "button" class= generator_bt generator_btn-small"
+id= "generate" >Создать QR-код</button>
+</div>
+<div class= generator_right'>
+«div class= "generator_arcode">
+canvas id= grcode'></canvas›
+</div>
+«button type= "button" class="generator_btn" id="download">Скачать QR-
+код</button>
+</div>
+</div>
+<script src= https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/
+qrious.min.js ss/script»
+‹script src= script.js's/script>
